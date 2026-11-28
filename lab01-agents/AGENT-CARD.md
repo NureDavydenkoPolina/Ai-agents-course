@@ -7,7 +7,7 @@
 - Дата: 28.11.2026
 - Автор: Давиденко Поліна Ігорівна, група ПЗПІ-23-3, e-mail polina.davydenko@nure.ua
 - Ліцензія: MIT
-- Посилання на архів:
+- Посилання на архів: https://github.com/NureDavydenkoPolina/Ai-agents-course
 
 ## 2. Призначення
 
